@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07143b">
+<title>A New Year Wish for Disha ✨</title>
+<style>
+:root{--gold:#ffe7a3;--pink:#ffb6d0;--white:#f8f7ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--white);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 15%,#263e91 0%,#101e58 40%,#050b25 100%);overflow-x:hidden}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:0}
+.star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;opacity:.65;animation:twinkle 3s infinite ease-in-out}
+@keyframes twinkle{0%,100%{opacity:.2;transform:scale(.7)}50%{opacity:1;transform:scale(1.5)}}
+main{position:relative;z-index:1;width:min(760px,92%);margin:auto;padding:55px 0 70px;text-align:center}
+.eyebrow{font:600 11px Arial,sans-serif;letter-spacing:4px;color:var(--gold);text-transform:uppercase}
+h1{font-size:clamp(36px,8vw,68px);line-height:1.04;margin:18px 0 8px;font-weight:500}
+h1 span{display:block;color:var(--gold);font-style:italic}
+.sub{font:15px/1.7 Arial,sans-serif;color:#d8e0ff;max-width:510px;margin:18px auto 30px}
+.glasses{height:175px;display:flex;justify-content:center;align-items:center;gap:34px;margin:18px auto 22px}
+.glass{position:relative;width:48px;height:112px;animation:float 3s ease-in-out infinite}
+.glass:nth-child(2){animation-delay:.5s}
+.cup{height:82px;border:2px solid rgba(255,255,255,.9);border-top:2px solid #fff;border-radius:5px 5px 45% 45%;clip-path:polygon(0 0,100% 0,82% 100%,18% 100%);background:linear-gradient(to bottom,transparent 0 35%,#ffdf72 36%,#fff0a7 100%);filter:drop-shadow(0 0 10px #ffe7a377)}
+.stem{height:30px;width:2px;background:#fff;margin:auto}
+.base{width:35px;height:4px;border:1px solid #fff;border-radius:50%;margin:auto}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-9px) rotate(3deg)}}
+.panel{margin:30px auto;padding:28px 22px;border:1px solid #ffffff30;border-radius:22px;background:linear-gradient(135deg,#ffffff12,#ffffff06);box-shadow:0 18px 55px #0003;backdrop-filter:blur(8px)}
+.panel h2{font-size:clamp(25px,5vw,38px);font-weight:500;margin:0 0 14px;color:var(--gold)}
+.panel p{font:15px/1.85 Arial,sans-serif;color:#e4e8ff;margin:0 auto;max-width:560px}
+button{border:0;border-radius:999px;padding:15px 25px;background:linear-gradient(100deg,#ff8fbd,#ffd18b);color:#1a1740;font-weight:700;font-size:14px;letter-spacing:.3px;cursor:pointer;box-shadow:0 8px 25px #ff9fc044;transition:transform .2s}
+button:active{transform:scale(.97)}
+#surprise{display:none;margin-top:22px;padding:18px;border-radius:15px;background:#ffffff12;font:15px/1.8 Arial,sans-serif;color:#fff}
+.wishes{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
+.wish{padding:17px 12px;border:1px solid #ffffff25;border-radius:15px;background:#ffffff0b;font:13px/1.6 Arial,sans-serif;color:#e9edff}
+.wish b{display:block;color:var(--gold);font:italic 20px Georgia,serif;margin-bottom:5px}
+footer{font:12px Arial,sans-serif;color:#b9c5f0;margin-top:35px;letter-spacing:1px}
+.heart{color:#ff9fca}
+@media(max-width:480px){main{padding-top:42px}.wishes{grid-template-columns:1fr 1fr}.panel{padding:24px 17px}.glasses{transform:scale(.9)}}
+</style>
+</head>
+<body>
+<div id="stars"></div>
+<main>
+  <div class="eyebrow">A little something for you</div>
+  <h1>My first toast of <span>2027</span></h1>
+  <p class="sub">is to you, Disha — and to every beautiful dream, little adventure and happy moment waiting for us this year.</p>
+  <div class="glasses" aria-label="Two sparkling celebration glasses">
+    <div class="glass"><div class="cup"></div><div class="stem"></div><div class="base"></div></div>
+    <div class="glass"><div class="cup"></div><div class="stem"></div><div class="base"></div></div>
+  </div>
+  <section class="panel">
+    <div class="eyebrow">What I'm wishing for</div>
+    <h2>More of these, in 2027 ✨</h2>
+    <p>More reasons to smile, more memories to keep, more courage for our dreams, and more days that feel special just because we shared them.</p>
+  </section>
+  <section class="panel">
+    <h2>Dear Disha,</h2>
+    <p>Thank you for being a lovely part of my year. I hope 2027 brings you peace, confidence, success and countless reasons to be happy. Whatever this year brings, I hope we keep cheering for each other and making beautiful memories.</p>
+  </section>
+  <section class="panel">
+    <div class="eyebrow">One thing from my heart</div>
+    <h2>I'm truly sorry, Disha</h2>
+    <p>I know I made a mistake, and I'm genuinely sorry for hurting you. I don't want to make excuses or take your feelings lightly. You deserved more care and understanding from me. I'll learn from this and try to show it through my actions, not just words. I hope you can forgive me whenever you're ready. ❤️</p>
+    <div style="margin-top:22px"><button id="revealBtn" type="button">Open your little surprise ✨</button></div>
+    <div id="surprise">Here's my New Year promise: I'll keep supporting your dreams, celebrating your wins and making time for the little moments that matter. Happy New Year, Disha! <span class="heart">♥</span></div>
+  </section>
+  <div class="eyebrow">A toast to new beginnings</div>
+  <h2 style="font-weight:500;font-size:clamp(24px,5vw,36px);margin:12px 0;color:var(--gold)">Cheers to 2027 🥂</h2>
+  <footer>MADE WITH CARE · FOR DISHA <span class="heart">♥</span></footer>
+</main>
+<script>
+const sky=document.getElementById('stars');
+for(let i=0;i<95;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(Math.random()*4)+'s';s.style.opacity=(.2+Math.random()*.7);sky.appendChild(s)}
+document.getElementById('revealBtn').addEventListener('click',()=>{const box=document.getElementById('surprise');box.style.display='block';document.getElementById('revealBtn').textContent='A little wish, just for you ♥';box.scrollIntoView({behavior:'smooth',block:'center'})});
+</script>
+</body>
+</html>
